@@ -1,0 +1,80 @@
+﻿@{
+    ViewData["Title"] = "Modernos";
+}
+
+<style>
+    .page-header {
+        background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                    url('/images/moderno1.jpg') center/cover no-repeat;
+        color: white;
+        text-align: center;
+        padding: 80px 20px;
+    }
+
+    .page-header h1 { font-size: 3rem; font-weight: bold; }
+    .page-header p  { font-size: 1.2rem; color: #00e5ff; }
+
+    .content-section {
+        padding: 50px 20px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    .auto-card {
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+        margin-bottom: 30px;
+    }
+
+    .auto-card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .auto-card .info {
+        padding: 15px;
+        background: #1a1a2e;
+        color: white;
+    }
+
+    .auto-card h5 { color: #00e5ff; font-weight: bold; }
+</style>
+
+<div class="page-header">
+    <h1>⚡ Autos Modernos</h1>
+    <p>Tecnología de punta y el futuro del transporte</p>
+</div>
+
+<div class="content-section">
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="auto-card">
+                <img src="/images/moderno1.jpg" alt="Moderno 1" />
+                <div class="info">
+                    <h5>Tesla Model S Plaid</h5>
+                    <p>0-100 km/h en menos de 2 segundos. El eléctrico más rápido.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="auto-card">
+                <img src="/images/moderno2.jpg" alt="Moderno 2" />
+                <div class="info">
+                    <h5>BMW iX M60</h5>
+                    <p>SUV eléctrico con inteligencia artificial integrada.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="auto-card">
+                <img src="/images/moderno3.jpg" alt="Moderno 3" />
+                <div class="info">
+                    <h5>Rivian R1T</h5>
+                    <p>La pickup eléctrica que redefine la aventura moderna.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,85 @@
+﻿@{
+    ViewData["Title"] = "Exclusivo";
+}
+
+<style>
+    .page-header {
+        background: linear-gradient(135deg, #1a1a2e, #e94560);
+        color: white;
+        text-align: center;
+        padding: 80px 20px;
+    }
+
+    .page-header h1 { font-size: 3rem; font-weight: bold; }
+    .page-header p  { font-size: 1.2rem; color: #f0c040; }
+
+    .video-section {
+        padding: 50px 20px;
+        max-width: 900px;
+        margin: auto;
+        text-align: center;
+    }
+
+    .video-section h2 {
+        color: #1a1a2e;
+        font-size: 2rem;
+        margin-bottom: 20px;
+    }
+
+    .video-wrapper {
+        position: relative;
+        padding-bottom: 56.25%;
+        height: 0;
+        overflow: hidden;
+        border-radius: 15px;
+        box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+    }
+
+    .video-wrapper iframe {
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        border: none;
+    }
+
+    .extra-info {
+        margin-top: 40px;
+        padding: 30px;
+        background: #f8f9fa;
+        border-radius: 15px;
+        text-align: left;
+    }
+</style>
+
+<div class="page-header">
+    <h1>⭐ Autos Exclusivos</h1>
+    <p>Lo más raro, costoso y único del mundo automotriz</p>
+</div>
+
+<div class="video-section">
+    <h2>🎬 Video Destacado</h2>
+    <p class="text-muted mb-4">
+        Descubre los autos más exclusivos y costosos del planeta
+    </p>
+
+  
+    <div class="video-wrapper">
+        <iframe 
+            src="https://www.youtube.com/embed/lPbynEtxU9o"
+            title="Autos Exclusivos"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <div class="extra-info mt-4">
+        <h4>¿Por qué son tan especiales?</h4>
+        <p>Los autos exclusivos combinan ingeniería extrema, materiales únicos y producción limitada. 
+        Cada unidad es prácticamente una obra de arte con motor.</p>
+        <ul>
+            <li>🔧 Fabricación artesanal</li>
+            <li>💰 Precios desde $1 millón de dólares</li>
+            <li>🌍 Solo decenas de unidades en el mundo</li>
+            <li>🏆 Piezas de colección automotriz</li>
+        </ul>
+    </div>
+</div>

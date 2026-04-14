@@ -1,0 +1,79 @@
+﻿@{
+    ViewData["Title"] = "Clásicos";
+}
+
+<style>
+    .page-header {
+        background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                    url('/images/clasico1.jpg') center/cover no-repeat;
+        color: white;
+        text-align: center;
+        padding: 80px 20px;
+    }
+
+    .page-header h1 { font-size: 3rem; font-weight: bold; }
+    .page-header p  { font-size: 1.2rem; color: #f0c040; }
+
+    .content-section {
+        padding: 50px 20px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    .auto-card {
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+        margin-bottom: 30px;
+    }
+
+    .auto-card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .auto-card .info {
+        padding: 15px;
+        background: white;
+    }
+
+    .auto-card h5 { color: #0f3460; font-weight: bold; }
+</style>
+
+<div class="page-header">
+    <h1>🏛️ Autos Clásicos</h1>
+    <p>Historia, elegancia y nostalgia sobre cuatro ruedas</p>
+</div>
+
+<div class="content-section">
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="auto-card">
+                <img src="/images/clasico1.jpg" alt="Clásico 1" />
+                <div class="info">
+                    <h5>Ford Mustang 1965</h5>
+                    <p>El ícono americano que definió una generación entera de muscle cars.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="auto-card">
+                <img src="/images/clasico2.jpg" alt="Clásico 2" />
+                <div class="info">
+                    <h5>Chevrolet Bel Air 1957</h5>
+                    <p>Símbolo de los años 50, diseño atemporal y estilo inigualable.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="auto-card">
+                <img src="/images/clasico3.jpg" alt="Clásico 3" />
+                <div class="info">
+                    <h5>Volkswagen Escarabajo</h5>
+                    <p>El auto del pueblo que conquistó al mundo entero.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

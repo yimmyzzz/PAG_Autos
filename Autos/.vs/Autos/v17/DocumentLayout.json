@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ALGORITMOS\\Autos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|e:\\algoritmos\\autos\\autos\\views\\home\\exclusivo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|solutionrelative:autos\\views\\home\\exclusivo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|e:\\algoritmos\\autos\\autos\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|solutionrelative:autos\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|e:\\algoritmos\\autos\\autos\\views\\home\\modernos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|solutionrelative:autos\\views\\home\\modernos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|e:\\algoritmos\\autos\\autos\\views\\home\\lujo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|solutionrelative:autos\\views\\home\\lujo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|e:\\algoritmos\\autos\\autos\\views\\home\\deportivos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|solutionrelative:autos\\views\\home\\deportivos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|e:\\algoritmos\\autos\\autos\\views\\home\\clasicos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|solutionrelative:autos\\views\\home\\clasicos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|e:\\algoritmos\\autos\\autos\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|solutionrelative:autos\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|e:\\algoritmos\\autos\\autos\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|solutionrelative:autos\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|e:\\algoritmos\\autos\\autos\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CC99D53-0CFF-4068-B7D0-806208F3A92B}|Autos\\Autos.csproj|solutionrelative:autos\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "E:\\ALGORITMOS\\Autos\\Autos\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Autos\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "E:\\ALGORITMOS\\Autos\\Autos\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Autos\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T18:52:45.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Exclusivo.cshtml",
+              "DocumentMoniker": "E:\\ALGORITMOS\\Autos\\Autos\\Views\\Home\\Exclusivo.cshtml",
+              "RelativeDocumentMoniker": "Autos\\Views\\Home\\Exclusivo.cshtml",
+              "ToolTip": "E:\\ALGORITMOS\\Autos\\Autos\\Views\\Home\\Exclusivo.cshtml",
+              "RelativeToolTip": "Autos\\Views\\Home\\Exclusivo.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAUwEMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T18:52:34.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Modernos.cshtml",
+              "DocumentMoniker": "E:\\ALGORITMOS\\Autos\\Autos\\Views\\Home\\Modernos.cshtml",
+              "RelativeDocumentMoniker": "Autos\\Views\\Home\\Modernos.cshtml",
+              "ToolTip": "E:\\ALGORITMOS\\Autos\\Autos\\Views\\Home\\Modernos.cshtml",
+              "RelativeToolTip": "Autos\\Views\\Home\\Modernos.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAUwE8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T18:52:11.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Lujo.cshtml",
+              "DocumentMoniker": "E:\\ALGORITMOS\\Autos\\Autos\\Views\\Home\\Lujo.cshtml",
+              "RelativeDocumentMoniker": "Autos\\Views\\Home\\Lujo.cshtml",
+              "ToolTip": "E:\\ALGORITMOS\\Autos\\Autos\\Views\\Home\\Lujo.cshtml",
+              "RelativeToolTip": "Autos\\Views\\Home\\Lujo.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAUwE8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T18:51:45.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Deportivos.cshtml",
+              "DocumentMoniker": "E:\\ALGORITMOS\\Autos\\Autos\\Views\\Home\\Deportivos.cshtml",
+              "RelativeDocumentMoniker": "Autos\\Views\\Home\\Deportivos.cshtml",
+              "ToolTip": "E:\\ALGORITMOS\\Autos\\Autos\\Views\\Home\\Deportivos.cshtml",
+              "RelativeToolTip": "Autos\\Views\\Home\\Deportivos.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAUwE4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T18:51:16.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Clasicos.cshtml",
+              "DocumentMoniker": "E:\\ALGORITMOS\\Autos\\Autos\\Views\\Home\\Clasicos.cshtml",
+              "RelativeDocumentMoniker": "Autos\\Views\\Home\\Clasicos.cshtml",
+              "ToolTip": "E:\\ALGORITMOS\\Autos\\Autos\\Views\\Home\\Clasicos.cshtml",
+              "RelativeToolTip": "Autos\\Views\\Home\\Clasicos.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T18:50:46.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\ALGORITMOS\\Autos\\Autos\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Autos\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\ALGORITMOS\\Autos\\Autos\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Autos\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAUwFsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T18:47:18.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\ALGORITMOS\\Autos\\Autos\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Autos\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\ALGORITMOS\\Autos\\Autos\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Autos\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T18:45:04.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\ALGORITMOS\\Autos\\Autos\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Autos\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\ALGORITMOS\\Autos\\Autos\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Autos\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAUwIwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T18:33:29.319Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
